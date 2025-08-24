@@ -1,0 +1,11 @@
+
+services:
+  - type: web
+    name: scoutlay-backend
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: FOOTBALL_DATA_API_KEY
+        sync: false
